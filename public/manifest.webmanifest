@@ -1,0 +1,16 @@
+{
+  "name": "Roofline",
+  "short_name": "Roofline",
+  "description": "AI property mapping and valuation software that extracts building footprints and roof types from satellite and drone imagery, matches structures to the existing register to find unbilled properties, and proposes evidence-based valuations for qualified valuers and revenue officers to confirm.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0e17",
+  "theme_color": "#0b0e17",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
